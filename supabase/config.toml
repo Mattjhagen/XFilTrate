@@ -1,0 +1,3 @@
+project_id = "clearletter"
+[functions.inbox]
+verify_jwt = true
